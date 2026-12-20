@@ -2,9 +2,12 @@
 
 **Free, ad-free video & MP3 downloader for Windows, plus free in-browser PDF, image and audio tools.**
 
-[Website](https://vidra.site/en/) · [Download for Windows](https://vidra.site/download/en) · [Android APK](https://vidra.site/download/android) · [Free online tools](https://vidra.site/en/tools/) · [Guides](https://vidra.site/en/guides/)
+[Website](https://vidra.site/en/) · [Microsoft Store](https://apps.microsoft.com/detail/9N67KXVMMCMV) · [Download for Windows](https://vidra.site/download/en) · [Android APK](https://vidra.site/download/android) · [Free online tools](https://vidra.site/en/tools/) · [Guides](https://vidra.site/en/guides/)
 
 No account, no ads, no watermarks. Available in 12 languages.
+
+<a href="https://apps.microsoft.com/detail/9N67KXVMMCMV"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get it from Microsoft"></a>
+
 
 ---
 
@@ -16,7 +19,7 @@ No account, no ads, no watermarks. Available in 12 languages.
 - Works with [many sites](https://vidra.site/en/sites/); powered by [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [FFmpeg](https://ffmpeg.org/)
 - Browser extension for [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/jojkaoccjfeheccencmpahoaabgepdlb) and [Firefox](https://addons.mozilla.org/firefox/addon/vidra-video-downloader/)
 
-Requirements: Windows 10 or 11. An Android version is also available.
+Requirements: Windows 10 or 11. Also available on the [Microsoft Store](https://apps.microsoft.com/detail/9N67KXVMMCMV), where updates are installed automatically. An Android version is also available.
 
 > Only download content you have the right to download.
 
